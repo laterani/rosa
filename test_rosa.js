@@ -1,5 +1,5 @@
 ﻿/**
- * TEST SUITE: Laterano Daily Holy Rosary (rosa)
+ * TEST SUITE: Laterani Daily Holy Rosary (rosa)
  * Kiểm thử độ ổn định & cấu hình
  */
 
@@ -17,7 +17,7 @@ function recordResult(name, passed, details) {
 
 async function runTests() {
   console.log('====================================================');
-  console.log('🧪 BẮT ĐẦU KIỂM THỬ DỰ ÁN: rosa (Laterano Daily Holy Rosary)');
+  console.log('🧪 BẮT ĐẦU KIỂM THỬ DỰ ÁN: rosa (Laterani Daily Holy Rosary)');
   console.log('====================================================\n');
 
   const dir = __dirname;
@@ -96,17 +96,17 @@ async function runTests() {
     recordResult('5. Volume mặc định là 50% (tránh lỗi Number(null) === 0)', false, e.message);
   }
 
-  // TEST 6: Kiểm tra thương hiệu Laterano Daily Holy Rosary & footer Laterano Study có hiệu ứng tim đập
+  // TEST 6: Kiểm tra thương hiệu Laterani Daily Holy Rosary & footer Laterani Study có hiệu ứng tim đập
   try {
-    const hasTitle = html.includes('<title>Laterano Daily Holy Rosary</title>');
-    const hasBrandHeading = html.includes('<h1 class="brand-title">Laterano Daily Holy Rosary</h1>');
-    const hasMediaArtist = html.includes('artist: "Laterano Daily Holy Rosary"');
-    const hasFooter = html.includes('class="hihi-site-footer"') && html.includes('&copy; 2025 Laterano Study. Được phát triển với') && html.includes('bởi Xuân Hải');
+    const hasTitle = html.includes('<title>Laterani Daily Holy Rosary</title>');
+    const hasBrandHeading = html.includes('<h1 class="brand-title">Laterani Daily Holy Rosary</h1>');
+    const hasMediaArtist = html.includes('artist: "Laterani Daily Holy Rosary"');
+    const hasFooter = html.includes('class="hihi-site-footer"') && html.includes('&copy; 2025 Laterani Study. Được phát triển với') && html.includes('bởi Xuân Hải');
     const hasHeartPulse = html.includes('class="hihi-heart-icon"') && html.includes('@keyframes hihiHeartPulse') && html.includes('@media (prefers-reduced-motion: no-preference)');
     const passed = hasTitle && hasBrandHeading && hasMediaArtist && hasFooter && hasHeartPulse;
-    recordResult('6. Thương hiệu Laterano Daily Holy Rosary & footer Laterano Study tim đập', passed, `title=${hasTitle}, h1=${hasBrandHeading}, footer=${hasFooter}, pulse=${hasHeartPulse}`);
+    recordResult('6. Thương hiệu Laterani Daily Holy Rosary & footer Laterani Study tim đập', passed, `title=${hasTitle}, h1=${hasBrandHeading}, footer=${hasFooter}, pulse=${hasHeartPulse}`);
   } catch (e) {
-    recordResult('6. Thương hiệu Laterano Daily Holy Rosary & footer Laterano Study tim đập', false, e.message);
+    recordResult('6. Thương hiệu Laterani Daily Holy Rosary & footer Laterani Study tim đập', false, e.message);
   }
 
   // TEST 7: Kiểm tra tính toàn vẹn container MP4 (ftyp + moov không bị hỏng atom) trên Mulia (id-glorious.m4a)
