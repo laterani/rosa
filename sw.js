@@ -1,11 +1,12 @@
 ﻿// Laterani Daily Holy Rosary - Service Worker (Offline Cache)
-const CACHE_NAME = 'hihi-rosa-v2.15-sanctuary';
+const CACHE_NAME = 'hihi-rosa-v2.16-sanctuary';
 const CACHE_PREFIX = 'hihi-rosa-';
 const STATIC_ASSETS = [
   './',
   './hihi-monitor.js',
   './index.html',
   './laterani-pwa.js',
+  './laterani-festive.js',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
